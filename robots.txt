@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hanaebekkari-architecte.com/sitemap-index.xml
